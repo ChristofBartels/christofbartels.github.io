@@ -1,0 +1,14 @@
+# Basis-Konfiguration für dein Jupyter Book
+title: Mein Jupyter Book
+author: Max Mustermann
+logo: null
+execute:
+  execute_notebooks: "off"
+html:
+  favicon: null
+  use_repository_button: true
+  use_edit_page_button: true
+  use_issues_button: true
+repository:
+  url: https://github.com/<DEIN_USERNAME>/mein-jupyterbook
+  branch: main
